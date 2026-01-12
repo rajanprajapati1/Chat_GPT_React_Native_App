@@ -1,29 +1,35 @@
 {
   "expo": {
-    "name": "ChatGptExpo",
-    "slug": "ChatGptExpo",
+    "name": "Droko",
+    "slug": "droko",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./src/assests/logo256x256.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./src/assests/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.droko.app"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./src/assests/logo256x256.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "softwareKeyboardLayoutMode": "resize",
+      "package": "com.droko.app"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./src/assests/logo256x256.png"
+    },
+    "extra": {  
+      "eas": {
+        "projectId": "08acfbcb-bf94-413a-89ae-8ac732944cb4"
+      }
     }
   }
 }
